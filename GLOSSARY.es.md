@@ -2,7 +2,7 @@
 
 ## Índice
 
-[A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f) · [G](#g) · [H](#h) · [I](#i) · [J](#j) · [K](#k) · [L](#l) · [M](#m) · [N](#n) · [O](#o) · [P](#p) · [R](#r) · [S](#s) · [T](#t) · [U](#u) · [V](#v) · [W](#w) · [X](#x) · [Z](#z) · [Í](#í)
+[A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f) · [G](#g) · [H](#h) · [I](#i) · [J](#j) · [K](#k) · [L](#l) · [M](#m) · [N](#n) · [O](#o) · [P](#p) · [R](#r) · [S](#s) · [T](#t) · [U](#u) · [V](#v) · [W](#w) · [X](#x) · [Z](#z)
 
 ### A
 
@@ -228,6 +228,9 @@
 - **IAM (AWS)** — [AWS — Servicios Principales](cloud/aws/core-services.es.md)
 - **IAM (GCP)** — [GCP — Servicios Principales](cloud/gcp/core-services.es.md)
 - **Idempotencia** — [Atributos de calidad de sistemas](system-design/quality-attributes.es.md#idempotencia)
+- **Índice** — [Índices](database/indexes.es.md)
+- **Índice compuesto** — [Índices](database/indexes.es.md#índices-compuestos)
+- **Índice parcial** — [Índices](database/indexes.es.md#índice-parcial-postgres)
 - **Inmutabilidad** — [Atributos de calidad de sistemas](system-design/quality-attributes.es.md#inmutabilidad)
 - **INP (Interaction to Next Paint)** — [Web Vitals](frontend-react/web-vitals.es.md#core-web-vitals)
 - **Interceptor (NestJS)** — [Pipes, Guards, Interceptors y Exception Filters](stacks/nestjs/pipes-guards-interceptors-filters.es.md#interceptors--comportamiento-antes-y-después-del-handler)
@@ -307,15 +310,6 @@
 
 - **N+1 (problema)** — [Diagnóstico Backend](diagnostics/backend.es.md#problema-n1)
 - **Namespaces / cgroups** — [Dockerización](devops/docker.es.md#virtualización--el-origen-de-los-contenedores)
-
-### Í
-
-- **Índice** — [Índices](database/indexes.es.md)
-- **Índice compuesto** — [Índices](database/indexes.es.md#índices-compuestos)
-- **Índice parcial** — [Índices](database/indexes.es.md#índice-parcial-postgres)
-
-### N
-
 - **NestJS** — [NestJS — Arquitectura](stacks/nestjs/architecture.es.md)
 - **Nginx** — [Reverse Proxy](backend/reverse-proxy.es.md) · [AWS — Servicios Principales](cloud/aws/core-services.es.md#complementos-nice-to-have) · [Nginx como reverse proxy](devops/deploy-vps.es.md#4-nginx-como-reverse-proxy)
 - **No Content (204)** — [HTTP Status Codes](system-design/http-status-codes.es.md#2xx--success)
